@@ -8,21 +8,24 @@ every ingredient is in grams (nothing below 0.05g, so a beginner's
 0.01g scale can measure it), the fragrance oils total 1.95g and the
 perfumer's alcohol 8.05g, and the top/heart/base layers use exactly
 the public Libre notes named in the brief, lavender in both the top
-and the heart. Two steps cover mixing and maceration, and one
-patch-test note closes it.
+and the heart. The balance is lavender- and orange-blossom-forward,
+with the sharper jasmine, petitgrain and cedar reined in so they
+support rather than dominate. Two steps cover mixing (half the
+alcohol first, to dissolve the sticky absolutes) and maceration,
+and one patch-test note closes it.
 """
 
 import os
 
 ENTRY = """LIBRE-INSPIRED KITCHEN PERFUME (original, not the proprietary formula)
-Makes one 10.00g bottle. Weigh on a 0.01g scale.
-Top: lavender oil 0.30g, mandarin oil 0.35g, blackcurrant bud absolute 0.05g, petitgrain oil 0.15g.
-Heart: lavender oil 0.20g, orange blossom oil 0.25g, jasmine absolute 0.15g.
-Base: synthetic musk 0.15g, vanilla absolute 0.15g, cedarwood oil 0.15g, synthetic ambergris 0.05g.
+One 10.00g bottle; tare it on a 0.01g scale.
+Top: lavender oil 0.35g, mandarin oil 0.30g, blackcurrant bud absolute 0.05g, petitgrain oil 0.10g.
+Heart: lavender oil 0.25g, orange blossom oil 0.30g, jasmine absolute 0.10g.
+Base: synthetic musk 0.15g, vanilla absolute 0.20g, cedarwood oil 0.10g, synthetic ambergris 0.05g.
 Perfumer's alcohol 8.05g.
-1. Put base, then heart, then top oils in the bottle; add the alcohol, cap and shake 30 seconds.
-2. Macerate 14 days in a dark, cool cupboard, shaking once daily; rest 2 days before spraying.
-Patch test: dab a little on your inner elbow, wait 24 hours, and do not use it if redness or itching appears.
+1. Weigh base, heart, then top in. Add half the alcohol, swirl to dissolve absolutes, add the rest, cap, shake 30 seconds. Keep from flames.
+2. Macerate 14 days dark and cool; shake daily week one, rest 2 days, test on paper first.
+Patch test: one drop inside your elbow, wait 24 hours; wash off and stop if it burns, reddens or itches.
 """
 
 
